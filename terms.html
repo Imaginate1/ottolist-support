@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottolist - Terms of Use</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-hover: #4f46e5;
+            --bg-color: #0f172a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --card-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(236, 72, 153, 0.15) 0px, transparent 50%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            animation: floatIn 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes floatIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .logo-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: linear-gradient(135deg, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .terms-section {
+            margin-bottom: 2rem;
+        }
+
+        .terms-section h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #e2e8f0;
+            margin-bottom: 0.75rem;
+        }
+
+        .terms-section p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .terms-section ul {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            padding-left: 1.25rem;
+        }
+
+        .terms-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .terms-section a {
+            color: #818cf8;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .terms-section a:hover {
+            color: #a5b4fc;
+            text-decoration: underline;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid var(--card-border);
+            margin: 1.5rem 0;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            color: #818cf8;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+            margin-top: 1rem;
+        }
+
+        .back-link:hover {
+            color: #a5b4fc;
+        }
+
+        .back-link span {
+            margin-right: 0.5rem;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 2rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo-icon">✨</div>
+            <h1>Terms of Use</h1>
+            <p class="subtitle">Ottolist</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Agreement</h2>
+            <p>By downloading, accessing, or using Ottolist, you agree to be bound by these Terms of Use and Apple's Standard End User License Agreement (EULA).</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="terms-section">
+            <h2>Apple's Standard EULA</h2>
+            <p>Ottolist is licensed to you under the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard Licensed Application End User License Agreement (EULA)</a>. By using this app, you agree to the terms of that agreement.</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="terms-section">
+            <h2>Subscription Terms</h2>
+            <p>Ottolist offers auto-renewable subscription plans that unlock premium features:</p>
+            <ul>
+                <li><strong>Monthly Plan:</strong> $7.99/month</li>
+                <li><strong>Annual Plan:</strong> $81.99/year</li>
+            </ul>
+            <p>Payment will be charged to your Apple ID account at confirmation of purchase. Your subscription will automatically renew unless cancelled at least 24 hours before the end of the current billing period. Your account will be charged for renewal within 24 hours prior to the end of the current period.</p>
+            <p>You can manage or cancel your subscription at any time through your Apple ID Account Settings. Any unused portion of a free trial period will be forfeited when you purchase a subscription.</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="terms-section">
+            <h2>Privacy</h2>
+            <p>Your privacy is important to us. Please refer to our <a href="privacy.html">Privacy Policy</a> for details on how we handle your data.</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="terms-section">
+            <h2>Contact</h2>
+            <p>If you have questions about these Terms of Use, please contact us at <a href="mailto:testingemailottolist@gmail.com">testingemailottolist@gmail.com</a>.</p>
+        </div>
+
+        <a href="index.html" class="back-link"><span>←</span> Back to Support</a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Sarah Bird. All rights reserved.
+    </div>
+
+</body>
+</html>
